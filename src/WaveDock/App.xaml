@@ -1,0 +1,50 @@
+<Application x:Class="WaveDock.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Application.Resources>
+    <ResourceDictionary>
+        <ResourceDictionary.MergedDictionaries>
+            <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls"/>
+        </ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="Surface" Color="#F3F6F8"/>
+                    <SolidColorBrush x:Key="Panel" Color="#FFFFFF"/>
+                    <SolidColorBrush x:Key="PanelEdge" Color="#DFE5EA"/>
+                    <Color x:Key="MicColor">#087E76</Color>
+                    <SolidColorBrush x:Key="MicTint" Color="{StaticResource MicColor}"/>
+                    <SolidColorBrush x:Key="MicBadge" Color="#DFF5F0"/>
+                    <Color x:Key="OutputColor">#376AC8</Color>
+                    <SolidColorBrush x:Key="OutputTint" Color="{StaticResource OutputColor}"/>
+                    <SolidColorBrush x:Key="OutputBadge" Color="#E7EFFF"/>
+                    <SolidColorBrush x:Key="SliderTrackFill" Color="#C4D1DB"/>
+                    <SolidColorBrush x:Key="MeterTrack" Color="#E9EFF1"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="Surface" Color="#14191F"/>
+                    <SolidColorBrush x:Key="Panel" Color="#20272F"/>
+                    <SolidColorBrush x:Key="PanelEdge" Color="#343E48"/>
+                    <Color x:Key="MicColor">#5CDBBC</Color>
+                    <SolidColorBrush x:Key="MicTint" Color="{StaticResource MicColor}"/>
+                    <SolidColorBrush x:Key="MicBadge" Color="#163F3A"/>
+                    <Color x:Key="OutputColor">#92BCFF</Color>
+                    <SolidColorBrush x:Key="OutputTint" Color="{StaticResource OutputColor}"/>
+                    <SolidColorBrush x:Key="OutputBadge" Color="#203958"/>
+                    <SolidColorBrush x:Key="SliderTrackFill" Color="#536170"/>
+                    <SolidColorBrush x:Key="MeterTrack" Color="#3B4854"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="HighContrast">
+                    <SolidColorBrush x:Key="Surface" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="Panel" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="PanelEdge" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <StaticResource x:Key="MicColor" ResourceKey="SystemColorHighlightColor"/>
+                    <SolidColorBrush x:Key="MicTint" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="MicBadge" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <StaticResource x:Key="OutputColor" ResourceKey="SystemColorHighlightColor"/>
+                    <SolidColorBrush x:Key="OutputTint" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="OutputBadge" Color="{ThemeResource SystemColorWindowColor}"/>
+                    <SolidColorBrush x:Key="SliderTrackFill" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                    <SolidColorBrush x:Key="MeterTrack" Color="{ThemeResource SystemColorWindowTextColor}"/>
+                </ResourceDictionary>
+        </ResourceDictionary.ThemeDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+</Application>
